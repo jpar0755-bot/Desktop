@@ -1,0 +1,13 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+pydeck>=0.9
+geopandas>=0.14
+shapely>=2.0
+fiona>=1.9
+pyproj>=3.6
+pyarrow>=14.0
+fastparquet>=2024.2
+# optional but recommended for FSQ parquet querying
+duckdb>=0.10

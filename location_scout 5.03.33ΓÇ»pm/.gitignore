@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+data/cache/
+data/fsq/raw/
+data/fsq/*.parquet
+data/gtfs/
